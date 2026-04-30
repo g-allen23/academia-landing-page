@@ -1,5 +1,3 @@
-** ACADEMIA **
-
 # 🏋️ Iron Gym — Landing Page de Academia
 
 Landing page moderna e estratégica desenvolvida para academias que buscam aumentar a captação de alunos através de uma presença digital forte, rápida e orientada à conversão.
